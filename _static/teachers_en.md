@@ -3,8 +3,8 @@ name: Teachers
 lang: en
 ---
 
-Welcome to the DESI High **Teachers' Guide**! This page is here to help you get a hold of the tools and resources available through DESI High.
-Whether you want to learn more about the DESI High program, need help getting started with the notebooks, or are looking for additional support, we've got you covered.
+Welcome to the DESI Discovery Labs **Teachers' Guide**! This page is here to help you get a hold of the tools and resources available through DESI Discovery Labs.
+Whether you want to learn more about the DESI Discovery Labs program, need help getting started with the notebooks, or are looking for additional support, we've got you covered.
 
 <div class="notification is-danger is-dark">
     <button class="delete"></button>
@@ -72,7 +72,7 @@ The notebooks, data and package are available on [GitHub](https://github.com/DES
 
 
 ### You are not alone!
-If you need further assistance, our team is here to help. Whether you're interested in an in-person meeting, a remote session, or training from a DESI High team member, we encourage you to reach out. 
+If you need further assistance, our team is here to help. Whether you're interested in an in-person meeting, a remote session, or training from a DESI Discovery Labs team member, we encourage you to reach out. 
 
 We're also open to feedback and contributions, so don't hesitate to share your ideas or suggestions to help us improve. You can contact us through our [contact page](contact.html) or the [forum]({{ site.links.forum }}).
 
@@ -85,7 +85,7 @@ Finally, we offer a wealth of additional resources, including images, slides, an
 
 ------
 
-**Thank you for being a part of the DESI High community**. Together, we can inspire the next generation of learners and researchers!
+**Thank you for being a part of the DESI Discovery Labs community**. Together, we can inspire the next generation of learners and researchers!
 
 <br/>
 <div class="notification is-primary">

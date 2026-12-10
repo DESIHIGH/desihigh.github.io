@@ -3,12 +3,12 @@ name: Introduction content
 lang: en
 ---
 
-DESI High is a place where you can carry out your own science experiments and learn about the mysteries of our universe. DESI High’s online notebooks teach lessons in science and computer programming that will let you experience working with and analyzing real scientific data. Through DESI High, you will become familiar with the ongoing Dark Energy Spectroscopic Instrument Survey that is mapping the locations of tens of millions of galaxies in our night sky.
+DESI Discovery Labs is a place where you can carry out your own science experiments and learn about the mysteries of our universe. DESI Discovery Labs’s online notebooks teach lessons in science and computer programming that will let you experience working with and analyzing real scientific data. Through DESI Discovery Labs, you will become familiar with the ongoing Dark Energy Spectroscopic Instrument Survey that is mapping the locations of tens of millions of galaxies in our night sky.
 
-Read on to learn more about the DESI Survey and the science behind it, and then get ready to jump in and begin your own work as a DESI High scientist!
+Read on to learn more about the DESI Survey and the science behind it, and then get ready to jump in and begin your own work as a DESI Discovery Labs scientist!
 
 <small>
-    🤓☝️ DESI High is designed for high school students, but it is also suitable for undergraduate and postgraduate students as well. 
+    🤓☝️ DESI Discovery Labs is designed for high school students, but it is also suitable for undergraduate and postgraduate students as well. 
 </small>
 
 <!-- omit in toc -->
@@ -16,7 +16,7 @@ Read on to learn more about the DESI Survey and the science behind it, and then 
 - [Origins of DESI: The Mystery of Dark Energy](#origins-of-desi-the-mystery-of-dark-energy)
 - [Introduction to DESI](#introduction-to-desi)
 - [Meet the principal](#meet-the-principal)
-- [How does DESI High work?](#how-does-desi-high-work)
+- [How does DESI Discovery Labs work?](#how-does-desi-high-work)
 
 ### Origins of DESI: The Mystery of Dark Energy
 Our universe is expanding. Astronomical observations tell us that the space between galaxies is getting larger over time, while the galaxies themselves stay the same size. This expansion is well understood and is explained by Albert Einstein's theory of General Relativity. When the universe started with the Big Bang, it was small, hot, and dense, and it has since expanded up until the present day.
@@ -48,7 +48,7 @@ One way that we can study dark energy is by making a giant, three-dimensional ma
 ### Meet the principal
 The existence of dark energy was irrefutably confirmed by Lawrence Berkeley Lab's very own <a href="https://en.wikipedia.org/wiki/Saul_Perlmutter">Saul Perlmutter</a>, Brian Schmidt and Adam Reiss in 1998, when they discovered that the universe's expansion was accelerating. They were awarded the <a href="https://www.nobelprize.org/prizes/physics/2011/summary/">Nobel Prize in Physics in 2011</a> for their work.
 
-As honorary principal at DESI High, Saul has a special opening address to all the students, including you!
+As honorary principal at DESI Discovery Labs, Saul has a special opening address to all the students, including you!
 
 <div class="columns is-centered is-vcentered" id="saul-letter">
     <div class="column is-three-quarters-desktop is-full-touch has-text-centered" style="height: 500px;">
@@ -64,9 +64,9 @@ As honorary principal at DESI High, Saul has a special opening address to all th
     🤓☝️ Take a hands-on look at Saul's experiment in our <a href="curriculum.html">Dark Energy</a> notebook!
 </small>
 
-### How does DESI High work?
-To start with DESI High, pick a <i class="has-text-warning">curriculum</i> that interests you. The notebooks will open in <a href="https://mybinder.org" target="_blank">Binder</a> in a new tab. Learn more about the courses, notebooks and how to use them by clicking on the button below. Then, pick a notebook and start exploring the universe!
+### How does DESI Discovery Labs work?
+To start with DESI Discovery Labs, pick a <i class="has-text-warning">curriculum</i> that interests you. The notebooks will open in <a href="https://mybinder.org" target="_blank">Binder</a> in a new tab. Learn more about the courses, notebooks and how to use them by clicking on the button below. Then, pick a notebook and start exploring the universe!
 
-If you follow this course with a teacher or a DESI High mentor, follow their instructions on how to proceed. Do not hesitate to ask questions and seek help when needed!
+If you follow this course with a teacher or a DESI Discovery Labs mentor, follow their instructions on how to proceed. Do not hesitate to ask questions and seek help when needed!
 
 🤓☝️ If you do not know Python, the <code>Code 101</code> curriculum is a great place to start. It will teach you the basics of Python programming, which is the language we use to analyze data from DESI.

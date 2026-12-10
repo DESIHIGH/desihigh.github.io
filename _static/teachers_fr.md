@@ -3,8 +3,8 @@ name: Teachers
 lang: fr
 ---
 
-Bienvenue dans le **Guide des enseignants** de DESI High ! Cette page est là pour vous aider à prendre en main les outils et ressources disponibles via DESI High.
-Que vous souhaitiez en savoir plus sur le programme DESI High, que vous ayez besoin d'aide pour démarrer avec les notebooks, ou que vous cherchiez un soutien supplémentaire, nous sommes là pour vous aider.
+Bienvenue dans le **Guide des enseignants** de DESI Discovery Labs ! Cette page est là pour vous aider à prendre en main les outils et ressources disponibles via DESI Discovery Labs.
+Que vous souhaitiez en savoir plus sur le programme DESI Discovery Labs, que vous ayez besoin d'aide pour démarrer avec les notebooks, ou que vous cherchiez un soutien supplémentaire, nous sommes là pour vous aider.
 
 <div class="notification is-danger is-dark">
     <button class="delete"></button>
@@ -72,7 +72,7 @@ Les notebooks, les données et le package sont disponibles sur [GitHub](https://
 
 
 ### Vous n'êtes pas seul !
-Si vous avez besoin d'une assistance supplémentaire, notre équipe est là pour vous aider. Que vous soyez intéressé par une intervention en personne, une session à distance, ou une formation par un membre de l'équipe DESI High, nous vous encourageons à nous contacter.
+Si vous avez besoin d'une assistance supplémentaire, notre équipe est là pour vous aider. Que vous soyez intéressé par une intervention en personne, une session à distance, ou une formation par un membre de l'équipe DESI Discovery Labs, nous vous encourageons à nous contacter.
 
 Nous sommes ouverts aux retours et aux contributions pour améliorer les ressources et le matériel pédagogique. N'hésitez pas à partager vos idées ou suggestions avec nous. Vous pouvez nous contacter via notre [page de contact](contact.html) ou le [forum]({{ site.links.forum }}).
 
@@ -85,7 +85,7 @@ Enfin, nous proposons des ressources additionnelles, telles que des images, des 
 
 ------
 
-**Merci de faire partie de la communauté DESI High !**. Ensemble, nous pouvons inspirer la prochaine génération d'élèves et de chercheurs !
+**Merci de faire partie de la communauté DESI Discovery Labs !**. Ensemble, nous pouvons inspirer la prochaine génération d'élèves et de chercheurs !
 
 <br/>
 <div class="notification is-primary">
