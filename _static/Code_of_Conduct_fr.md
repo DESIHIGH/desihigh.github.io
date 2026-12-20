@@ -7,11 +7,11 @@ lang: fr
 
 ### 1. Objectif
 
-L'objectif principal de DESI High est d'être inclusif pour le plus grand nombre de contributeurs, avec les parcours les plus variés et divers possibles. Ainsi, nous nous engageons à fournir un environnement amical, sûr et accueillant pour tous, indépendamment du genre, de l'orientation sexuelle, des capacités, de l'origine ethnique, du statut socio-économique et de la religion (ou de son absence).
+L'objectif principal de DESI Discovery Labs est d'être inclusif pour le plus grand nombre de contributeurs, avec les parcours les plus variés et divers possibles. Ainsi, nous nous engageons à fournir un environnement amical, sûr et accueillant pour tous, indépendamment du genre, de l'orientation sexuelle, des capacités, de l'origine ethnique, du statut socio-économique et de la religion (ou de son absence).
 
 Ce code de conduite décrit nos attentes envers tous ceux qui participent à notre communauté, ainsi que les conséquences des comportements inacceptables.
 
-Nous invitons tous ceux qui participent à DESI High à nous aider à créer des expériences sûres et positives pour tout le monde.
+Nous invitons tous ceux qui participent à DESI Discovery Labs à nous aider à créer des expériences sûres et positives pour tout le monde.
 
 ### 2. Citoyenneté Open [Source/Culture/Tech]
 
@@ -50,7 +50,7 @@ Les comportements suivants sont considérés comme du harcèlement et sont inacc
 
 ### 5. Politique sur les armes
 
-Aucune arme ne sera autorisée lors des événements DESI High, dans les espaces communautaires ou dans d'autres lieux couverts par le champ d'application de ce Code de Conduite. Les armes incluent, mais ne se limitent pas à, des armes à feu, des explosifs (y compris des feux d'artifice) et de grands couteaux tels que ceux utilisés pour la chasse ou l'exposition, ainsi que tout autre objet utilisé dans le but de causer des blessures ou des dommages à autrui. Toute personne vue en possession de l'un de ces objets sera priée de partir immédiatement et ne sera autorisée à revenir qu'en l'absence de l'arme. Les membres de la communauté doivent également se conformer à toutes les lois locales et nationales à ce sujet.
+Aucune arme ne sera autorisée lors des événements DESI Discovery Labs, dans les espaces communautaires ou dans d'autres lieux couverts par le champ d'application de ce Code de Conduite. Les armes incluent, mais ne se limitent pas à, des armes à feu, des explosifs (y compris des feux d'artifice) et de grands couteaux tels que ceux utilisés pour la chasse ou l'exposition, ainsi que tout autre objet utilisé dans le but de causer des blessures ou des dommages à autrui. Toute personne vue en possession de l'un de ces objets sera priée de partir immédiatement et ne sera autorisée à revenir qu'en l'absence de l'arme. Les membres de la communauté doivent également se conformer à toutes les lois locales et nationales à ce sujet.
 
 ### 6. Conséquences des comportements inacceptables
 

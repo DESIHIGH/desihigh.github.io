@@ -5,9 +5,9 @@ layout: markdown
 
 {% include breadcrumbs.html breadcrumbs=true is_md=true %}
 
-# Style Guide for DESI High Website
+# Style Guide for DESI Discovery Labs Website
 
-This document provides a style guide for the DESI High website, including design elements, components, and best practices for creating a consistent user experience.
+This document provides a style guide for the DESI Discovery Labs website, including design elements, components, and best practices for creating a consistent user experience.
 
 ## Design Elements
 
@@ -50,6 +50,6 @@ This document provides a style guide for the DESI High website, including design
     - Which ones? (free and open source preferred)
 
 
-# Style guide for DESI High Notebooks
+# Style guide for DESI Discovery Labs Notebooks
 
 See the [trac documentation](https://desi.lbl.gov/trac/wiki/DesiHigh/StyleGuide) for now

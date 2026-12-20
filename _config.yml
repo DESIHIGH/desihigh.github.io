@@ -1,8 +1,8 @@
 # Site configuration
-title: DESI High
+title: DESI Discovery Labs
 
 # navbar/footer configuration
-navbar_title: "DESI High"
+navbar_title: "DESI Discovery Labs"
 show_language_switcher: true
 language_switcher_list: true # Set to false to display language as a modal
 show_theme_switcher: false # Disable to fix the theme to light or dark

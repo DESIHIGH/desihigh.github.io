@@ -18,7 +18,7 @@
     "Contact": "Contact",
     "Credits": "Crédits",
 
-    "Welcome to DESI High!": "Bienvenue à DESI High !",
+    "Welcome to DESI Discovery Labs!": "Bienvenue à DESI Discovery Labs !",
     "School of the Dark Universe": "L'école de l'Univers Sombre",
     "Courses": "Cours",
     "News": "Actualités",
@@ -32,11 +32,11 @@
 
     "Read more": "Lire la suite",
 
-    "Teachers intro":"🏫 Vous avez une classe pleine d'élèves intéressés par DESI High ? Nous avons une équipe de scientifiques d'élite aux quatre coins du monde prête à vous aider à démarrer !",
+    "Teachers intro":"🏫 Vous avez une classe pleine d'élèves intéressés par DESI Discovery Labs ? Nous avons une équipe de scientifiques d'élite aux quatre coins du monde prête à vous aider à démarrer !",
     "Teachers intro 2":"📎Ou, consultez nos ressources et pages pour enseignants pour découvrir comment commencer avec votre classe.",
 
     "Mail info 1": "📬 Vous avez du courrier !",
-    "Mail info 2": "👉 Cliquez ici pour lire la lettre de bienvenue aux étudiants de DESI High.",
+    "Mail info 2": "👉 Cliquez ici pour lire la lettre de bienvenue aux étudiants de DESI Discovery Labs.",
     "Read": "✉️ Lire",
 
     "Pro tips:": "Astuces de pro :",
@@ -52,11 +52,11 @@
     "Contact warning": "<strong>Note :</strong> Pour les questions, suggestions ou problèmes, veillez nous contacter via le forum. Nous répondrons dès que possible.",
 
     "FAQ title": "Questions Fréquemment Posées (FAQ)",
-    "FAQ intro": "Vous trouverez ici des réponses aux questions courantes sur DESI High.",
+    "FAQ intro": "Vous trouverez ici des réponses aux questions courantes sur DESI Discovery Labs.",
     "Ask a question": "Poser une question",
     "faq_1": {
-        "question": "Qu'est-ce que DESI High ?",
-        "answer": "DESI High est une plateforme en ligne gratuite conçue pour aider les lycéens à apprendre l'astronomie et la science des données grâce à une expérience pratique avec de vraies données astronomiques."
+        "question": "Qu'est-ce que DESI Discovery Labs ?",
+        "answer": "DESI Discovery Labs est une plateforme en ligne gratuite conçue pour aider les lycéens à apprendre l'astronomie et la science des données grâce à une expérience pratique avec de vraies données astronomiques."
     },
     "faq_2": {
         "question": "Comment puis-je m'inscrire ?",
@@ -66,7 +66,7 @@
     "About DESI": "À propos de DESI",
     "Meet the team!": "Rencontrez l'équipe !",
     "Legacy members": "Anciens membres",
-    "Legacy members 1": "Cette page liste les anciens membres de l'équipe DESI High qui ont contribué à la création de cette plateforme. Bien qu'ils ne soient plus actifs, leur travail a été essentiel pour construire DESI High et nous les remercions pour leurs contributions !",
+    "Legacy members 1": "Cette page liste les anciens membres de l'équipe DESI Discovery Labs qui ont contribué à la création de cette plateforme. Bien qu'ils ne soient plus actifs, leur travail a été essentiel pour construire DESI Discovery Labs et nous les remercions pour leurs contributions !",
     "team": {
         "Bao Ban": "Bao Ban est un éducateur passionné et un défenseur de la communication scientifique. Fort d'une formation en physique et d'un vif intérêt pour la vulgarisation, Bao a consacré sa carrière à rendre accessibles au public des concepts scientifiques complexes. Son objectif principal est de mobiliser les jeunes apprenants et d'inspirer la prochaine génération de scientifiques.",
         "Retired Bao Ban": "Ce Bao Ban est vieux et est parti se retirer dans les montagnes de l'Arizona. Nous lui souhaitons le meilleur !",
@@ -79,10 +79,10 @@
         "location": "Lowell, Massachusetts, USA",
         "excerpt": "Située à San Francisco, Lowell High School est la plus ancienne école publique secondaire à l'ouest du fleuve Mississippi."
     },
-    "Become partner": "Si vous souhaitez devenir partenaire de DESI High, veuillez nous <a href=\"contact.html\">contacter</a> pour plus d'informations.",
+    "Become partner": "Si vous souhaitez devenir partenaire de DESI Discovery Labs, veuillez nous <a href=\"contact.html\">contacter</a> pour plus d'informations.",
 
-    "News intro": "Restez à jour avec les dernières actualités de DESI High ! Pour plus d'actualités de DESI, suivez-nous sur les <a href=\"#social-icons\">réseaux sociaux</a> !",
-    "Events intro": "Cette section contient les informations sur les projets en cours et les évènements à venir dans DESI High.",
+    "News intro": "Restez à jour avec les dernières actualités de DESI Discovery Labs ! Pour plus d'actualités de DESI, suivez-nous sur les <a href=\"#social-icons\">réseaux sociaux</a> !",
+    "Events intro": "Cette section contient les informations sur les projets en cours et les évènements à venir dans DESI Discovery Labs.",
 
     "Curriculums Overview": "Liste des curriculums",
     "Curriculums update": "⚠️ <strong>Note:</strong> Nos curriculums sont en cours de développements. N'hésitez pas à revenir régulièrement pour découvrir les nouveautés !",
@@ -107,7 +107,7 @@
     "Events archive": "Archives des événements",
     "Tags:": "Tags :",
 
-    "Credits intro": "Nous aimerions remercier les personnes et ressources suivantes pour leurs contributions au site web <i>DESI High</i> :",
+    "Credits intro": "Nous aimerions remercier les personnes et ressources suivantes pour leurs contributions au site web <i>DESI Discovery Labs</i> :",
     "Contributors": {
         "title 1": "Contributeurs",
         "website": "Conception et développement du site web",

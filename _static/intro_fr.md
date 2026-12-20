@@ -3,12 +3,12 @@ name: Introduction content
 lang: fr
 ---
 
-DESI High est un endroit où vous pourrez mener vos propres expériences scientifiques et apprendre les mystères de notre univers. Les notebooks en ligne de DESI High contiennent des leçons de science et de programmation informatique qui vous permettront d'analyser et de travailler avec de vraies données scientifiques. Au travers de à DESI High, vous vous familiariserez avec le relevé en cours du Dark Energy Spectroscopic Instrument qui cartographie les emplacements de dizaines de millions de galaxies dans notre ciel nocturne.
+DESI Discovery Labs est un endroit où vous pourrez mener vos propres expériences scientifiques et apprendre les mystères de notre univers. Les notebooks en ligne de DESI Discovery Labs contiennent des leçons de science et de programmation informatique qui vous permettront d'analyser et de travailler avec de vraies données scientifiques. Au travers de à DESI Discovery Labs, vous vous familiariserez avec le relevé en cours du Dark Energy Spectroscopic Instrument qui cartographie les emplacements de dizaines de millions de galaxies dans notre ciel nocturne.
 
-Lisez la suite pour en apprendre plus sur le relevé DESI et la science qui le sous-tend, puis préparez-vous à y plonger et à commencer votre propre travail en tant que scientifique de DESI High !
+Lisez la suite pour en apprendre plus sur le relevé DESI et la science qui le sous-tend, puis préparez-vous à y plonger et à commencer votre propre travail en tant que scientifique de DESI Discovery Labs !
 
 <small>
-    🤓☝️ DESI High est conçu pour les lycéens, mais il convient également aux étudiants de premier et de deuxième cycle universitaire.
+    🤓☝️ DESI Discovery Labs est conçu pour les lycéens, mais il convient également aux étudiants de premier et de deuxième cycle universitaire.
 </small>
 
 <!-- omit in toc -->
@@ -16,7 +16,7 @@ Lisez la suite pour en apprendre plus sur le relevé DESI et la science qui le s
 - [Origines de DESI : Le mystère de l'énergie noire](#origines-de-desi--le-mystère-de-lénergie-noire)
 - [Introduction à DESI](#introduction-à-desi)
 - [Rencontrez le principal](#rencontrez-le-principal)
-- [Comment fonctionne DESI High ?](#comment-fonctionne-desi-high-)
+- [Comment fonctionne DESI Discovery Labs ?](#comment-fonctionne-desi-high-)
 
 ### Origines de DESI : Le mystère de l'énergie noire
 Notre univers est en expansion. Les observations astronomiques nous indiquent que l'espace entre les galaxies s'agrandit avec le temps, tandis que les galaxies elles-mêmes restent de la même taille. Cette expansion est bien comprise et est expliquée par la théorie de la relativité générale d'Albert Einstein. Lorsque l'univers a commencé avec le Big Bang, il était petit, chaud et dense, et il s'est depuis étendu jusqu'à nos jours.
@@ -48,7 +48,7 @@ Une manière d'étudier l'énergie noire est de créer une immense carte en troi
 ### Rencontrez le principal
 L'existence de l'énergie noire a été confirmée de manière irréfutable par <a href="https://en.wikipedia.org/wiki/Saul_Perlmutter">Saul Perlmutter</a>, Brian Schmidt et Adam Reiss du Lawrence Berkeley Lab en 1998, lorsqu'ils ont découvert que l'expansion de l'univers s'accélérait. Ils ont reçu le <a href="https://www.nobelprize.org/prizes/physics/2011/summary/">Prix Nobel de Physique en 2011</a> pour leur travail.
 
-En tant que principal honoraire de DESI High, Saul a un discours d'ouverture spécial pour tous les étudiants, y compris vous !
+En tant que principal honoraire de DESI Discovery Labs, Saul a un discours d'ouverture spécial pour tous les étudiants, y compris vous !
 
 <div class="columns is-centered is-vcentered" id="saul-letter">
     <div class="column is-three-quarters-desktop is-full-touch has-text-centered" style="height: 500px;">
@@ -64,9 +64,9 @@ En tant que principal honoraire de DESI High, Saul a un discours d'ouverture sp�
     🤓☝️ Découvrez l'expérience de Saul dans notre <a href="curriculum.html">notebook sur l'énergie noire</a> !
 </small>
 
-### Comment fonctionne DESI High ?
-Pour commencer avec DESI High, choisissez un <i class="has-text-warning">curriculum</i> qui vous intéresse. Les notebooks s'ouvriront dans <a href="https://mybinder.org" target="_blank">Binder</a> dans un nouvel onglet. Apprenez-en plus sur les cours, les notebooks et comment les utiliser en cliquant sur le bouton ci-dessous. Ensuite, choisissez un notebook et commencez à explorer l'univers !
+### Comment fonctionne DESI Discovery Labs ?
+Pour commencer avec DESI Discovery Labs, choisissez un <i class="has-text-warning">curriculum</i> qui vous intéresse. Les notebooks s'ouvriront dans <a href="https://mybinder.org" target="_blank">Binder</a> dans un nouvel onglet. Apprenez-en plus sur les cours, les notebooks et comment les utiliser en cliquant sur le bouton ci-dessous. Ensuite, choisissez un notebook et commencez à explorer l'univers !
 
-Si vous suivez ce cours avec un enseignant ou un mentor de DESI High, suivez leurs instructions sur la façon de procéder. N'hésitez pas à poser des questions et à demander de l'aide si nécessaire !
+Si vous suivez ce cours avec un enseignant ou un mentor de DESI Discovery Labs, suivez leurs instructions sur la façon de procéder. N'hésitez pas à poser des questions et à demander de l'aide si nécessaire !
 
 🤓☝️ Si vous ne connaissez pas Python, le cours <code>Code 101</code> est un bon endroit pour commencer. Il vous apprendra les bases de programmation en Python, qui est le language utilisé pour analyser les données de DESI.
